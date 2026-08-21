@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Heaven Client topluluk config galerisi">
+  <title>Heaven Config Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <aside class="sidebar" aria-label="Ana menü">
+    <div class="brand">H</div>
+    <a class="nav-icon active" href="#configs" aria-label="Configler">◎</a>
+    <a class="nav-icon" href="https://github.com/len1th/heaven-config-hub" aria-label="GitHub">&lt;/&gt;</a>
+    <a class="nav-icon" href="https://github.com/len1th/heaven-config-hub/blob/main/CONTRIBUTING.md" aria-label="Config paylaş">＋</a>
+  </aside>
+
+  <main>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">HEAVEN COMMUNITY</p>
+        <h1>Config Hub</h1>
+        <p>Topluluk profillerini keşfet, tek tıkla kopyala ve Heaven Client'a aktar.</p>
+      </div>
+      <a class="submit-button" href="https://github.com/len1th/heaven-config-hub/blob/main/CONTRIBUTING.md">Config paylaş</a>
+    </header>
+
+    <section class="toolbar" id="configs" aria-label="Config filtreleri">
+      <label class="search">
+        <span>⌕</span>
+        <input id="search" type="search" placeholder="Config veya kullanıcı ara..." autocomplete="off">
+      </label>
+      <div class="filters" id="filters">
+        <button class="filter active" data-filter="all">Tümü</button>
+        <button class="filter" data-filter="performance">Performans</button>
+        <button class="filter" data-filter="visual">Görsel</button>
+        <button class="filter" data-filter="competitive">Competitive</button>
+      </div>
+    </section>
+
+    <section class="summary" aria-live="polite">
+      <span id="result-count">Configler yükleniyor...</span>
+      <span class="live"><i></i> Topluluk galerisi aktif</span>
+    </section>
+
+    <section class="grid" id="config-grid" aria-live="polite"></section>
+    <p class="empty" id="empty" hidden>Aramana uygun config bulunamadı.</p>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

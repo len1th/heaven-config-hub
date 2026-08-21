@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "configs": [
+    {
+      "id": "heaven-performance",
+      "name": "Performance",
+      "author": "len1th",
+      "description": "Düşük sistem yükü, temel oyuncu bilgileri ve bomb timer için dengeli profil.",
+      "tags": ["performance", "competitive"],
+      "features": ["Adaptive", "Bomb Timer", "Distance LOD"],
+      "file": "configs/heaven-performance.json",
+      "client_version": "1.1.0",
+      "updated": "2026-08-21"
+    },
+    {
+      "id": "clean-competitive",
+      "name": "Clean Competitive",
+      "author": "len1th",
+      "description": "Sade kutular, sağlık, radar, 105 FOV ve kamera sarsıntısı kapalı rekabetçi profil.",
+      "tags": ["competitive"],
+      "features": ["105 FOV", "No Shake", "Radar"],
+      "file": "configs/clean-competitive.json",
+      "client_version": "1.1.0",
+      "updated": "2026-08-21"
+    },
+    {
+      "id": "full-visual",
+      "name": "Full Visual",
+      "author": "len1th",
+      "description": "Görsel modüllerin çoğunu etkinleştiren, güçlü sistemlere yönelik detaylı profil.",
+      "tags": ["visual"],
+      "features": ["Skeleton", "Glow", "World Intel"],
+      "file": "configs/full-visual.json",
+      "client_version": "1.1.0",
+      "updated": "2026-08-21"
+    }
+  ]
+}
